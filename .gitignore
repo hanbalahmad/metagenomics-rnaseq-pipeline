@@ -9,6 +9,8 @@ reference/*.fa
 *.tmp
 fasterq.tmp.*
 
-!metagenomics_pipeline_architecture.png
+!parkinson_pipeline_architecture.png
 !qc_reports/
 !counts/
+!results/
+!parkinsons_rnaseq_dge.R
