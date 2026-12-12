@@ -14,3 +14,4 @@ fasterq.tmp.*
 !counts/
 !results/
 !parkinsons_rnaseq_dge.R
+*.html
