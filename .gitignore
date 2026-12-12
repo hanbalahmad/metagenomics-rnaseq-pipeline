@@ -1,4 +1,3 @@
-# Ignore raw data files and temporary SRA dumps
 raw_fastq/
 trimmed/
 alignments/
@@ -10,7 +9,6 @@ reference/*.fa
 *.tmp
 fasterq.tmp.*
 
-# Keep pipeline documentation, diagram, reports, and count tables
 !metagenomics_pipeline_architecture.png
 !qc_reports/
 !counts/
