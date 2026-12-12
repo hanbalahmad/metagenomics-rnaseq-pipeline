@@ -1,4 +1,3 @@
-# Ignore raw & intermediate alignment files exceeding GitHub 100MB limit
 raw_fastq/
 trimmed/
 alignments/
@@ -7,8 +6,6 @@ reference/*.fa
 *.fastq.gz
 *.bam
 *.bai
-
-# Keep scripts, reports, figures, and count matrix
 !metagenomics_pipeline_architecture.png
 !qc_reports/
 !counts/
